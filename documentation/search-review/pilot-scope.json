@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "policy_id": "cfd-pilot-oct29-v1",
+  "policy_id": "toc-review-nov24-purkinje-v1",
   "source_commit": "45905599ca479fc90bccd1a8569a5ee3a0a989c7",
   "catalog_sha256": "bb5fb085f20ba769abb184a74ca88ae26f23b25e5258d28f512a398ca1bc58d1",
-  "description": "This pilot covers getting started, vascular modeling and meshing, CFD examples and selected references. Other material is outside the pilot or awaiting review.",
+  "description": "This pilot covers getting started, vascular modeling and meshing, CFD examples and selected references. Other material is outside the pilot or awaiting review. This review also includes two source-verified sections on the Purkinje network from SimCardio.",
   "authority": "Local prototype scope chosen under Ryan's October29 instruction; not a published content-removal decision or runtime support guarantee.",
   "entries": {
     "clinical/aortofemoral1/boundary/readme.md": {
@@ -1599,8 +1599,8 @@
     "documentation/simcardio/electrophysiology/cep_example_pnet/readme.md": {
       "source_id": "DOC266",
       "source_sha256": "dcaad9c0d275b1412501fd831a4b1d2a29a42a1f63e660728381388ad7750ea1",
-      "status": "defer",
-      "reason": "Inherited specialist guides need source/owner review; no blanket canonical removal agreed."
+      "status": "include",
+      "reason": "Private TOC review on November 24. Selected published descriptive section verified against the pinned source hash and exact page fragment."
     },
     "documentation/simcardio/electrophysiology/cep_examples/readme.md": {
       "source_id": "DOC267",
@@ -1641,8 +1641,8 @@
     "documentation/simcardio/electrophysiology/pnet_intro/readme.md": {
       "source_id": "DOC273",
       "source_sha256": "9b33ff83ae1e27942fd6b031d05cc382c05c9b9979f0db631c573c2c208ede3e",
-      "status": "defer",
-      "reason": "Inherited specialist guides need source/owner review; no blanket canonical removal agreed."
+      "status": "include",
+      "reason": "Private TOC review on November 24. Selected published descriptive section verified against the pinned source hash and exact page fragment."
     },
     "documentation/simcardio/electrophysiology/pnet_issues/readme.md": {
       "source_id": "DOC274",

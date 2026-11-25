@@ -1539,6 +1539,32 @@
       "website_url": "https://simvascular.github.io/documentation/simcardio.html#mechanics-modeling",
       "outline_anchor": "source-5d22181dfd4a2826",
       "role_proposal": null
+    },
+    "DOC273": {
+      "trail": [
+        "SimCardio",
+        "Cardiac Electrophysiology",
+        "Purkinje Network",
+        "Introduction"
+      ],
+      "source_sha256": "9b33ff83ae1e27942fd6b031d05cc382c05c9b9979f0db631c573c2c208ede3e",
+      "source_path": "documentation/simcardio/electrophysiology/pnet_intro/readme.md",
+      "website_url": "https://simvascular.github.io/documentation/simcardio.html#pnet-intro",
+      "outline_anchor": "source-7c5bdbed47323bff",
+      "role_proposal": null
+    },
+    "DOC266": {
+      "trail": [
+        "SimCardio",
+        "Cardiac Electrophysiology",
+        "Examples",
+        "Activation of Purkinje Network"
+      ],
+      "source_sha256": "dcaad9c0d275b1412501fd831a4b1d2a29a42a1f63e660728381388ad7750ea1",
+      "source_path": "documentation/simcardio/electrophysiology/cep_example_pnet/readme.md",
+      "website_url": "https://simvascular.github.io/documentation/simcardio.html#cep-example-pnet",
+      "outline_anchor": "source-42b3955ac525ed41",
+      "role_proposal": null
     }
   },
   "excluded_template_source_ids": [
@@ -1692,14 +1718,12 @@
     "DOC263",
     "DOC264",
     "DOC265",
-    "DOC266",
     "DOC267",
     "DOC268",
     "DOC269",
     "DOC270",
     "DOC271",
     "DOC272",
-    "DOC273",
     "DOC274",
     "DOC275",
     "DOC276",
@@ -1718,5 +1742,5 @@
     "DOC290",
     "DOC291"
   ],
-  "scope_policy_id": "cfd-pilot-oct29-v1"
+  "scope_policy_id": "toc-review-nov24-purkinje-v1"
 }
